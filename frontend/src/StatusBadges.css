@@ -1,0 +1,66 @@
+.app-shell :is(.host-status,.buyer-room-status,.room-detail-status,.product-status,.room-status,.auction-status) {
+    display:inline-flex;
+    align-items:center;
+    justify-content:center;
+    width:fit-content;
+    padding:7px 12px;
+    border:1px solid #64748b66;
+    border-radius:999px;
+    background:#64748b22;
+    color:#d1d9e6;
+    font-size:13px;
+    line-height:1.5;
+    font-weight:750;
+    text-transform:capitalize;
+}
+.app-shell :is(.host-status,.buyer-room-status,.room-detail-status,.product-status,.room-status,.auction-status):is(.waiting,.pending,.unsold) {
+    color:#ffcb75;
+    border-color:#edaa455e;
+    background:#f59e0b22;
+}
+.app-shell :is(.host-status,.buyer-room-status,.room-detail-status,.product-status,.room-status,.auction-status):is(.live,.active,.running,.approved,.sold,.confirmed) {
+    color:#93e6b1;
+    border-color:#4ade8060;
+    background:#22c55e20;
+}
+.app-shell :is(.host-status,.buyer-room-status,.room-detail-status,.product-status,.room-status,.auction-status):is(.upcoming) {
+    color:#71c3f5;
+    border-color:#71c3f560;
+    background:#71c3f520;
+}
+.app-shell :is(.host-status,.buyer-room-status,.room-detail-status,.product-status,.room-status,.auction-status):is(.completed,.closed) {
+    color:#c4b1e8;
+    border-color:#c4b1e860;
+    background:#c4b1e820;
+}
+.app-shell :is(.host-status,.buyer-room-status,.room-detail-status,.product-status,.room-status,.auction-status):is(.rejected,.cancelled,.canceled) {
+    color:#ffa0ad;
+    border-color:#fb718565;
+    background:#f43f5e22;
+}
+.app-shell .waiting-countdown { color:#ffcb75; background:#f59e0b22; border:1px solid #edaa455e; }
+.app-shell .waiting-dot { background:#f5af43; box-shadow:0 0 0 8px #f59e0b20; }
+
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button[data-status] {
+    --filter-rgb:244,119,151;
+    color:rgb(var(--filter-rgb));
+    background:rgba(var(--filter-rgb),.08);
+    border:1px solid rgba(var(--filter-rgb),.4);
+    box-shadow:none;
+}
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button[data-status="upcoming"] { --filter-rgb:113,195,245; }
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button:is([data-status="waiting"],[data-status="pending"]) { --filter-rgb:255,194,102; }
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button:is([data-status="live"],[data-status="approved"]) { --filter-rgb:128,225,164; }
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button[data-status="completed"] { --filter-rgb:196,177,232; }
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button[data-status="booked"] { --filter-rgb:159,180,209; }
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button[data-status="rejected"] { --filter-rgb:255,139,148; }
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button[data-status]:is(.active,[aria-pressed="true"]) {
+    color:#101419;
+    background:rgb(var(--filter-rgb));
+    border-color:rgb(var(--filter-rgb));
+    box-shadow:0 0 0 2px rgba(var(--filter-rgb),.15);
+}
+.app-shell :is(.room-filters,.product-filters,.booking-tabs) button[data-status]:hover {
+    border-color:rgb(var(--filter-rgb));
+    box-shadow:0 0 0 2px rgba(var(--filter-rgb),.18);
+}

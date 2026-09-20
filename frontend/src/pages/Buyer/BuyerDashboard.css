@@ -1,0 +1,594 @@
+.buyer-page {
+    min-height: 100vh;
+    padding: 112px clamp(22px, 5vw, 72px) 64px;
+    box-sizing: border-box;
+    background: #101119;
+    color: #f7f7fa;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.buyer-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 34px;
+}
+
+.buyer-header h1 {
+    max-width: 760px;
+    margin: 7px 0 10px;
+    color: #ffffff;
+    font-size: clamp(32px, 4vw, 48px);
+    font-weight: 750;
+    letter-spacing: -0.045em;
+    line-height: 1.08;
+}
+
+.buyer-header p {
+    margin: 0;
+    color: #a8adc0;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+.page-eyebrow,
+.section-kicker {
+    display: block;
+    color: #f05a70;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.16em;
+    text-transform: uppercase;
+}
+
+.dashboard-hero {
+    margin-bottom: 30px;
+}
+
+.buyer-welcome {
+    padding-left: 18px;
+    border-left: 3px solid #e63752;
+}
+
+.buyer-stats {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 18px;
+    margin: 0 0 56px;
+}
+
+.buyer-stat-box {
+    position: relative;
+    min-height: 152px;
+    overflow: hidden;
+    padding: 22px;
+    border: 1px solid #292d3b;
+    border-radius: 17px;
+    background: linear-gradient(145deg, rgba(30, 32, 44, 0.96), rgba(22, 23, 33, 0.96));
+    box-sizing: border-box;
+    box-shadow: 0 16px 35px rgba(0, 0, 0, 0.16);
+    transition: transform 0.22s ease, border-color 0.22s ease;
+}
+
+.buyer-stat-box::after {
+    position: absolute;
+    right: -35px;
+    bottom: -45px;
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+    background: rgba(224, 55, 79, 0.1);
+    content: "";
+}
+
+.buyer-stat-box.live-stat::after {
+    background: rgba(43, 189, 104, 0.11);
+}
+
+.buyer-stat-box.won-stat::after {
+    background: rgba(245, 174, 44, 0.11);
+}
+
+.buyer-stat-box:hover {
+    border-color: #464c61;
+    transform: translateY(-3px);
+}
+
+.buyer-stat-box > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.buyer-stat-title {
+    color: #c4c8d5;
+    font-size: 14px;
+    font-weight: 650;
+}
+
+.stat-index {
+    color: #686d80;
+    font-size: 11px;
+    font-weight: 800;
+    letter-spacing: 0.08em;
+}
+
+.buyer-stat-number {
+    display: block;
+    margin: 10px 0 1px;
+    color: #ffffff;
+    font-size: 38px;
+    line-height: 1;
+}
+
+.buyer-stat-box small {
+    color: #7f8498;
+    font-size: 12px;
+}
+
+.booking-page-header {
+    padding-bottom: 26px;
+    border-bottom: 1px solid #272a37;
+}
+
+.buyer-tabs.booking-tabs {
+    display: inline-flex;
+    align-items: center;
+    gap: 5px;
+    margin: 0 0 42px;
+    padding: 5px;
+    background: #f9fafd;
+}
+
+.buyer-tabs button {
+    min-width: 125px;
+    padding: 11px 19px;
+    border: 0;
+    border-radius: 9px;
+    background: transparent;
+    color: #aeb3c3;
+    cursor: pointer;
+    font-size: 14px;
+    font-weight: 700;
+    transition: color 0.2s ease, background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buyer-tabs button:hover {
+    color: #ffffff;
+    background: #20232f;
+}
+
+.buyer-tabs button.active {
+    color: #ffffff;
+    background: #e63752;
+    box-shadow: 0 7px 18px rgba(230, 55, 82, 0.23);
+}
+
+.buyer-section {
+    margin-bottom: 52px;
+}
+
+.dashboard-section {
+    padding-top: 6px;
+}
+
+.won-products-section {
+    margin-top: 16px;
+}
+
+.section-heading {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 22px;
+}
+
+.section-heading h2 {
+    margin: 4px 0 0;
+    color: #ffffff;
+    font-size: 25px;
+    letter-spacing: -0.025em;
+}
+
+.section-heading > span {
+    color: #8c91a4;
+    font-size: 13px;
+}
+
+.section-link {
+    padding-bottom: 3px;
+    color: #f16b7e;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.section-link:hover {
+    color: #ffffff;
+    transform: translateX(3px);
+}
+
+.rooms-grid {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.room-card {
+    min-width: 0;
+    padding: 22px;
+    border: 1px solid #292d3a;
+    border-radius: 16px;
+    background: #191b25;
+    color: inherit;
+    box-sizing: border-box;
+    text-decoration: none;
+    transition: transform 0.22s ease, border-color 0.22s ease, box-shadow 0.22s ease;
+}
+
+.room-card:hover {
+    border-color: #4a5063;
+    box-shadow: 0 18px 38px rgba(0, 0, 0, 0.25);
+    transform: translateY(-4px);
+}
+
+.auction-room-card {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    min-height: 300px;
+    overflow: hidden;
+    isolation: isolate;
+}
+
+.room-card:focus-visible,
+.section-link:focus-visible,
+.buyer-tabs button:focus-visible {
+    outline: 3px solid rgba(240, 90, 112, 0.48);
+    outline-offset: 3px;
+}
+
+.auction-card-topline {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+}
+
+.buyer-room-status {
+    display: inline-flex;
+    align-items: center;
+    padding: 5px 10px;
+    border: 1px solid rgba(240, 90, 112, 0.25);
+    border-radius: 999px;
+    background: rgba(230, 55, 82, 0.1);
+    color: #ff8193;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.07em;
+    text-transform: uppercase;
+}
+
+.buyer-room-status.live {
+    border-color: rgba(42, 194, 105, 0.28);
+    background: rgba(42, 194, 105, 0.1);
+    color: #63dd94;
+}
+
+.buyer-room-status.completed,
+.buyer-room-status.cancelled {
+    border-color: #3a3e4d;
+    background: #242631;
+    color: #aeb2c0;
+}
+
+.auction-room-number {
+    color: #777c90;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.room-card h3 {
+    margin: 19px 0 17px;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+.auction-card-details {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 9px;
+    margin-bottom: 10px;
+}
+
+.auction-card-details > div,
+.auction-start-time {
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: #13151d;
+}
+
+.auction-card-details span,
+.auction-start-time > span,
+.booking-card-info span {
+    display: block;
+    margin-bottom: 4px;
+    color: #73798d;
+    font-size: 9px;
+    font-weight: 700;
+    letter-spacing: 0.09em;
+    text-transform: uppercase;
+}
+
+.auction-card-details strong,
+.auction-start-time strong {
+    color: #e8eaf0;
+    font-size: 13px;
+}
+
+.auction-start-time {
+    margin-bottom: 17px;
+}
+
+.auction-start-time strong {
+    display: block;
+    line-height: 1.4;
+}
+
+.view-book-button,
+.enter-room-link {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 9px;
+    margin-top: auto;
+    padding: 13px 16px;
+    border-radius: 9px;
+    background: #e63752;
+    color: #ffffff;
+    font-size: 15px;
+    font-weight: 800;
+    text-decoration: none;
+    transition: background 0.2s ease, box-shadow 0.2s ease;
+}
+
+.view-book-button span {
+    font-size: 17px;
+    transition: transform 0.2s ease;
+}
+
+.auction-room-card:hover .view-book-button,
+.enter-room-link:hover {
+    background: #f0445f;
+    box-shadow: 0 8px 20px rgba(230, 55, 82, 0.26);
+}
+
+.auction-room-card:hover .view-book-button span {
+    transform: translateX(3px);
+}
+
+.booking-room-card {
+    display: flex;
+    flex-direction: column;
+    min-height: 260px;
+}
+
+.booking-card-info {
+    display: grid;
+    gap: 10px;
+    margin-bottom: 18px;
+}
+
+.booking-card-info p {
+    margin: 0;
+    color: #cbd0dc;
+    font-size: 13px;
+    line-height: 1.45;
+}
+
+.booking-warning {
+    padding: 9px 11px;
+    border-radius: 8px;
+    background: rgba(230, 55, 82, 0.1);
+    color: #ff8193;
+    font-size: 12px;
+}
+
+.room-complete-label {
+    display: block;
+    margin-top: auto;
+    padding: 11px;
+    border-radius: 9px;
+    background: #242631;
+    color: #9ca1b3;
+    font-size: 12px;
+    font-weight: 700;
+    text-align: center;
+}
+
+.won-deals-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 20px;
+}
+
+.won-deal-card {
+    display: grid;
+    grid-template-columns: 175px minmax(0, 1fr);
+    min-height: 260px;
+    overflow: hidden;
+    border: 1px solid #292d3a;
+    border-radius: 16px;
+    background: #191b25;
+}
+
+.won-deal-card > img,
+.won-deal-image-placeholder {
+    width: 175px;
+    height: 100%;
+    min-height: 260px;
+    box-sizing: border-box;
+}
+
+.won-deal-card > img {
+    padding: 10px;
+    background: #ffffff;
+    object-fit: contain;
+}
+
+.won-deal-image-placeholder {
+    display: grid;
+    place-items: center;
+    background: linear-gradient(145deg, #292c3a, #20222e);
+    color: #72788d;
+    font-size: 20px;
+    font-weight: 800;
+}
+
+.won-deal-content {
+    min-width: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.won-deal-content h3 {
+    margin: 11px 0 7px;
+    color: #ffffff;
+    font-size: 19px;
+}
+
+.won-deal-content > p {
+    margin: 0;
+    color: #888ea1;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+.won-deal-details {
+    display: grid;
+    gap: 6px;
+    margin: 13px 0 15px;
+}
+
+.won-deal-details div {
+    display: grid;
+    grid-template-columns: 78px minmax(0, 1fr);
+    gap: 9px;
+}
+
+.won-deal-details dt {
+    color: #777d90;
+    font-size: 11px;
+}
+
+.won-deal-details dd {
+    min-width: 0;
+    margin: 0;
+    overflow-wrap: anywhere;
+    color: #d9dce4;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.won-deal-content .enter-room-link {
+    display: inline-flex;
+    margin-top: 0;
+    padding: 9px 14px;
+    font-size: 11px;
+}
+
+.buyer-empty {
+    padding: 34px;
+    border: 1px dashed #343847;
+    border-radius: 14px;
+    background: rgba(25, 27, 37, 0.7);
+    color: #858a9d;
+    font-size: 13px;
+    text-align: center;
+}
+
+.form-error {
+    margin: 0 0 24px;
+    padding: 13px 15px;
+    border: 1px solid rgba(230, 55, 82, 0.32);
+    border-radius: 10px;
+    background: rgba(230, 55, 82, 0.1);
+    color: #ff8496;
+    font-size: 13px;
+}
+
+@media (max-width: 1050px) {
+    .rooms-grid {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .won-deals-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .buyer-page {
+        padding: 98px 18px 42px;
+    }
+
+    .buyer-header h1 {
+        font-size: 34px;
+    }
+
+    .buyer-stats {
+        grid-template-columns: 1fr;
+        gap: 12px;
+        margin-bottom: 42px;
+    }
+
+    .buyer-stat-box {
+        min-height: 125px;
+    }
+
+    .buyer-tabs.booking-tabs {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        width: 100%;
+        box-sizing: border-box;
+    }
+
+    .buyer-tabs button {
+        min-width: 0;
+        padding: 10px 8px;
+        font-size: 12px;
+    }
+
+    .section-heading {
+        align-items: flex-start;
+    }
+
+    .rooms-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .won-deal-card {
+        grid-template-columns: 1fr;
+    }
+
+    .won-deal-card > img,
+    .won-deal-image-placeholder {
+        width: 100%;
+        height: 210px;
+        min-height: 0;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .buyer-stat-box,
+    .room-card,
+    .section-link,
+    .view-book-button span {
+        transition: none;
+    }
+}

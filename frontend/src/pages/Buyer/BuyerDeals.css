@@ -1,0 +1,790 @@
+.buyer-deals-page,
+.buyer-deal-details-page {
+    min-height: 100vh;
+    padding: 112px clamp(22px, 5vw, 72px) 64px;
+    box-sizing: border-box;
+    background: #101119;
+    color: #f7f7fa;
+    font-family: "Segoe UI", Arial, sans-serif;
+}
+
+.buyer-deals-header,
+.buyer-deal-details-header {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 24px;
+    margin-bottom: 30px;
+    padding-bottom: 26px;
+    border-bottom: 1px solid #292d3a;
+}
+
+.buyer-deals-header h1,
+.buyer-deal-details-header h1 {
+    margin: 7px 0 9px;
+    color: #ffffff;
+    font-size: clamp(34px, 4vw, 45px);
+    letter-spacing: -0.04em;
+    line-height: 1.08;
+}
+
+.buyer-deals-header p,
+.buyer-deal-details-header p {
+    max-width: 680px;
+    margin: 0;
+    color: #9ca2b4;
+    font-size: 15px;
+    line-height: 1.55;
+}
+
+.buyer-deals-eyebrow,
+.buyer-panel-label {
+    display: block;
+    color: #ef667a;
+    font-size: 10px;
+    font-weight: 800;
+    letter-spacing: 0.15em;
+    text-transform: uppercase;
+}
+
+.buyer-deals-user {
+    flex-shrink: 0;
+    padding: 8px 13px;
+    border: 1px solid #343846;
+    border-radius: 999px;
+    color: #bdc1ce;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+.buyer-deals-toolbar {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 18px;
+    margin-bottom: 28px;
+}
+
+.buyer-deal-filters {
+    display: inline-flex;
+    gap: 4px;
+    padding: 4px;
+    border: 1px solid #2d303d;
+    border-radius: 11px;
+    background: #181a23;
+}
+
+.buyer-deal-filters button {
+    padding: 9px 14px;
+    border: 0;
+    border-radius: 8px;
+    background: transparent;
+    color: #9ca1b2;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 700;
+    transition: background 0.2s ease, color 0.2s ease;
+}
+
+.buyer-deal-filters button:hover {
+    background: #232631;
+    color: #ffffff;
+}
+
+.buyer-deal-filters button.active {
+    background: #e63752;
+    color: #ffffff;
+}
+
+.buyer-deal-search input {
+    width: min(310px, 40vw);
+    padding: 11px 14px;
+    border: 1px solid #303441;
+    border-radius: 10px;
+    outline: none;
+    background: #181a23;
+    color: #ffffff;
+    font: inherit;
+    font-size: 13px;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease;
+}
+
+.buyer-deal-search input::placeholder {
+    color: #6f7588;
+}
+
+.buyer-deal-search input:focus {
+    border-color: #e63752;
+    box-shadow: 0 0 0 3px rgba(230, 55, 82, 0.1);
+}
+
+.sr-only {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    padding: 0;
+    margin: -1px;
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+}
+
+.buyer-deal-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.buyer-deal-card {
+    display: grid;
+    grid-template-columns: 150px minmax(0, 1fr);
+    min-width: 0;
+    overflow: hidden;
+    border: 1px solid #292d3a;
+    border-radius: 15px;
+    background: #191b25;
+    transition: border-color 0.2s ease, box-shadow 0.2s ease, transform 0.2s ease;
+}
+
+.buyer-deal-card:hover {
+    border-color: #44495a;
+    box-shadow: 0 16px 34px rgba(0, 0, 0, 0.22);
+    transform: translateY(-3px);
+}
+
+.buyer-deal-card-image {
+    display: grid;
+    place-items: center;
+    min-height: 225px;
+    background: #f5f5f6;
+    color: #8b90a0;
+    font-size: 18px;
+    font-weight: 800;
+}
+
+.buyer-deal-card-image img {
+    display: block;
+    width: 100%;
+    height: 225px;
+    padding: 10px;
+    box-sizing: border-box;
+    object-fit: contain;
+}
+
+.buyer-deal-card-body {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    padding: 19px;
+}
+
+.buyer-deal-card-top {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 10px;
+}
+
+.buyer-deal-card-top > span:first-child {
+    color: #757b8e;
+    font-size: 10px;
+    font-weight: 650;
+}
+
+.buyer-deal-card h2 {
+    margin: 18px 0 7px;
+    color: #ffffff;
+    font-size: 20px;
+    line-height: 1.3;
+    overflow-wrap: anywhere;
+}
+
+.buyer-deal-seller {
+    margin: 0;
+    color: #9298aa;
+    font-size: 12px;
+}
+
+.buyer-deal-card-footer {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 15px;
+    margin-top: auto;
+    padding-top: 22px;
+}
+
+.buyer-deal-card-footer > div span {
+    display: block;
+    margin-bottom: 4px;
+    color: #747a8d;
+    font-size: 9px;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.buyer-deal-card-footer strong {
+    color: #ffffff;
+    font-size: 18px;
+}
+
+.buyer-deal-card-footer a {
+    padding: 9px 12px;
+    border-radius: 8px;
+    background: #e63752;
+    color: #ffffff;
+    font-size: 11px;
+    font-weight: 750;
+    text-decoration: none;
+    white-space: nowrap;
+    transition: background 0.2s ease;
+}
+
+.buyer-deal-card-footer a:hover {
+    background: #f14861;
+}
+
+.buyer-deal-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: fit-content;
+    padding: 5px 9px;
+    border: 1px solid #404453;
+    border-radius: 999px;
+    background: #242631;
+    color: #b6bac8;
+    font-size: 9px;
+    font-weight: 800;
+    letter-spacing: 0.06em;
+    text-transform: uppercase;
+}
+
+.buyer-deal-status-pending {
+    border-color: rgba(245, 174, 44, 0.28);
+    background: rgba(245, 174, 44, 0.1);
+    color: #f5c45c;
+}
+
+.buyer-deal-status-confirmed,
+.buyer-deal-status-completed {
+    border-color: rgba(42, 194, 105, 0.28);
+    background: rgba(42, 194, 105, 0.1);
+    color: #63dd94;
+}
+
+.buyer-deal-status-rejected,
+.buyer-deal-status-cancelled {
+    border-color: rgba(230, 55, 82, 0.3);
+    background: rgba(230, 55, 82, 0.1);
+    color: #ff8193;
+}
+
+.buyer-deals-message {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 48px 24px;
+    border: 1px dashed #363a48;
+    border-radius: 14px;
+    background: #181a23;
+    text-align: center;
+}
+
+.buyer-deals-message > span {
+    display: grid;
+    place-items: center;
+    width: 38px;
+    height: 38px;
+    margin-bottom: 12px;
+    border-radius: 50%;
+    background: rgba(230, 55, 82, 0.1);
+    color: #f0677b;
+}
+
+.buyer-deals-message h2 {
+    margin: 0 0 7px;
+    color: #ffffff;
+    font-size: 20px;
+}
+
+.buyer-deals-message p {
+    margin: 0 0 17px;
+    color: #8f95a8;
+    font-size: 13px;
+}
+
+.buyer-deals-message a,
+.buyer-deals-message button {
+    padding: 10px 15px;
+    border: 0;
+    border-radius: 8px;
+    background: #e63752;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 750;
+    text-decoration: none;
+}
+
+.buyer-deals-error {
+    border-color: rgba(230, 55, 82, 0.35);
+}
+
+.buyer-deal-skeletons {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.buyer-deal-skeletons div,
+.buyer-deal-details-loading {
+    min-height: 225px;
+    border-radius: 15px;
+    background: linear-gradient(90deg, #191b25 25%, #222530 50%, #191b25 75%);
+    background-size: 200% 100%;
+    animation: buyer-deal-loading 1.3s infinite;
+}
+
+.buyer-deal-details-loading {
+    min-height: 430px;
+}
+
+@keyframes buyer-deal-loading {
+    to { background-position: -200% 0; }
+}
+
+.buyer-deal-back {
+    display: inline-flex;
+    margin-bottom: 28px;
+    color: #b0b5c4;
+    font-size: 13px;
+    font-weight: 700;
+    text-decoration: none;
+    transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.buyer-deal-back:hover {
+    color: #ffffff;
+    transform: translateX(-3px);
+}
+
+.buyer-deal-details-header {
+    align-items: center;
+}
+
+.buyer-deal-details-grid {
+    display: grid;
+    grid-template-columns: minmax(0, 1.4fr) minmax(290px, 0.6fr);
+    gap: 18px;
+}
+
+.buyer-deal-product-panel,
+.buyer-seller-panel,
+.buyer-deal-progress,
+.buyer-decision-panel,
+.buyer-cancel-reason {
+    border: 1px solid #292d3a;
+    border-radius: 15px;
+    background: #191b25;
+    box-sizing: border-box;
+}
+
+.buyer-deal-product-panel {
+    display: grid;
+    grid-template-columns: 230px minmax(0, 1fr);
+    gap: 24px;
+    padding: 22px;
+}
+
+.buyer-deal-product-image {
+    display: grid;
+    place-items: center;
+    width: 230px;
+    height: 230px;
+    overflow: hidden;
+    border-radius: 12px;
+    background: #f5f5f6;
+    color: #858a9a;
+    font-size: 22px;
+    font-weight: 800;
+}
+
+.buyer-deal-product-image img {
+    width: 100%;
+    height: 100%;
+    padding: 12px;
+    box-sizing: border-box;
+    object-fit: contain;
+}
+
+.buyer-deal-product-copy > span {
+    color: #757b8e;
+    font-size: 10px;
+    font-weight: 650;
+}
+
+.buyer-deal-product-copy h2 {
+    margin: 12px 0 9px;
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.buyer-deal-product-copy > p {
+    margin: 0;
+    color: #9298aa;
+    font-size: 13px;
+    line-height: 1.55;
+}
+
+.buyer-winning-price {
+    margin-top: 28px;
+    padding-top: 18px;
+    border-top: 1px solid #292d3a;
+}
+
+.buyer-winning-price span {
+    display: block;
+    margin-bottom: 5px;
+    color: #777d90;
+    font-size: 9px;
+    font-weight: 750;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.buyer-winning-price strong {
+    color: #ffffff;
+    font-size: 25px;
+}
+
+.buyer-seller-panel {
+    padding: 23px;
+}
+
+.buyer-seller-panel h2 {
+    margin: 9px 0 17px;
+    color: #ffffff;
+    font-size: 22px;
+}
+
+.buyer-contact-list {
+    display: flex;
+    flex-direction: column;
+    gap: 9px;
+    padding: 15px;
+    border-radius: 10px;
+    background: #13151d;
+}
+
+.buyer-contact-list a,
+.buyer-contact-list span {
+    color: #bec2cf;
+    font-size: 12px;
+    overflow-wrap: anywhere;
+    text-decoration: none;
+}
+
+.buyer-contact-list a:hover {
+    color: #f0677b;
+}
+
+.buyer-seller-panel > p {
+    margin: 17px 0 0;
+    color: #858b9e;
+    font-size: 12px;
+    line-height: 1.55;
+}
+
+.buyer-deal-progress {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 1px;
+    margin-top: 18px;
+    overflow: hidden;
+}
+
+.buyer-deal-progress > div {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 12px;
+    padding: 17px;
+    background: #191b25;
+}
+
+.buyer-deal-progress > div + div {
+    border-left: 1px solid #292d3a;
+}
+
+.buyer-deal-progress > div > span:first-child {
+    color: #8b91a3;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.buyer-decision-panel {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 30px;
+    margin-top: 18px;
+    padding: 23px;
+}
+
+.buyer-decision-copy h2 {
+    margin: 7px 0 5px;
+    color: #ffffff;
+    font-size: 21px;
+}
+
+.buyer-decision-copy p {
+    margin: 0;
+    color: #888ea0;
+    font-size: 12px;
+}
+
+.buyer-decision-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 10px;
+}
+
+.buyer-decision-actions button {
+    min-width: 125px;
+    padding: 11px 15px;
+    border: 0;
+    border-radius: 9px;
+    color: #ffffff;
+    cursor: pointer;
+    font: inherit;
+    font-size: 12px;
+    font-weight: 800;
+    transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.buyer-decision-actions button:hover:not(:disabled) {
+    transform: translateY(-1px);
+}
+
+.buyer-decision-actions button:disabled {
+    cursor: wait;
+    opacity: 0.6;
+}
+
+.buyer-button-secondary {
+    border: 1px solid #3a3e4d !important;
+    background: #252833;
+}
+
+.buyer-button-secondary:hover:not(:disabled) {
+    background: #303441;
+}
+
+.buyer-button-danger {
+    background: #b92d43;
+}
+
+.buyer-button-danger:hover:not(:disabled),
+.buyer-button-confirm {
+    background: #e63752;
+}
+
+.buyer-button-confirm:hover:not(:disabled) {
+    background: #f14861;
+}
+
+.buyer-reject-form {
+    width: min(100%, 520px);
+}
+
+.buyer-reject-form label {
+    display: block;
+    margin-bottom: 8px;
+    color: #d9dce4;
+    font-size: 12px;
+    font-weight: 700;
+}
+
+.buyer-reject-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #343846;
+    border-radius: 9px;
+    outline: none;
+    background: #13151d;
+    color: #ffffff;
+    box-sizing: border-box;
+    font: inherit;
+    font-size: 13px;
+    line-height: 1.5;
+    resize: vertical;
+}
+
+.buyer-reject-form textarea:focus {
+    border-color: #e63752;
+    box-shadow: 0 0 0 3px rgba(230, 55, 82, 0.1);
+}
+
+.buyer-reject-form .buyer-decision-actions {
+    margin-top: 10px;
+}
+
+.buyer-deal-notice,
+.buyer-deal-inline-error,
+.buyer-waiting-message,
+.buyer-cancel-reason {
+    margin: 0 0 18px;
+    padding: 13px 15px;
+    border-radius: 10px;
+    font-size: 12px;
+}
+
+.buyer-deal-notice {
+    border: 1px solid rgba(42, 194, 105, 0.28);
+    background: rgba(42, 194, 105, 0.1);
+    color: #63dd94;
+}
+
+.buyer-deal-inline-error,
+.buyer-cancel-reason {
+    border: 1px solid rgba(230, 55, 82, 0.3);
+    background: rgba(230, 55, 82, 0.1);
+    color: #ff8193;
+}
+
+.buyer-cancel-reason {
+    margin-top: 18px;
+}
+
+.buyer-cancel-reason strong,
+.buyer-cancel-reason p {
+    margin: 0;
+}
+
+.buyer-cancel-reason p {
+    margin-top: 5px;
+}
+
+.buyer-waiting-message {
+    margin-top: 18px;
+    border: 1px solid rgba(245, 174, 44, 0.25);
+    background: rgba(245, 174, 44, 0.08);
+    color: #e8bd62;
+}
+
+@media (max-width: 1050px) {
+    .buyer-deal-grid,
+    .buyer-deal-skeletons,
+    .buyer-deal-details-grid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 760px) {
+    .buyer-deals-page,
+    .buyer-deal-details-page {
+        padding: 98px 18px 42px;
+    }
+
+    .buyer-deals-header,
+    .buyer-deal-details-header,
+    .buyer-deals-toolbar,
+    .buyer-decision-panel {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .buyer-deals-user {
+        width: fit-content;
+    }
+
+    .buyer-deal-filters {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .buyer-deal-search input {
+        width: 100%;
+    }
+
+    .buyer-deal-card {
+        grid-template-columns: 115px minmax(0, 1fr);
+    }
+
+    .buyer-deal-card-image,
+    .buyer-deal-card-image img {
+        height: 100%;
+        min-height: 230px;
+    }
+
+    .buyer-deal-card-footer {
+        align-items: stretch;
+        flex-direction: column;
+    }
+
+    .buyer-deal-card-footer a {
+        text-align: center;
+    }
+
+    .buyer-deal-product-panel {
+        grid-template-columns: 1fr;
+    }
+
+    .buyer-deal-product-image {
+        width: 100%;
+        height: 230px;
+    }
+
+    .buyer-deal-progress {
+        grid-template-columns: 1fr;
+    }
+
+    .buyer-deal-progress > div + div {
+        border-top: 1px solid #292d3a;
+        border-left: 0;
+    }
+
+    .buyer-reject-form {
+        width: 100%;
+    }
+}
+
+@media (max-width: 480px) {
+    .buyer-deal-card {
+        grid-template-columns: 1fr;
+    }
+
+    .buyer-deal-card-image,
+    .buyer-deal-card-image img {
+        width: 100%;
+        height: 190px;
+        min-height: 0;
+    }
+
+    .buyer-decision-actions {
+        flex-direction: column-reverse;
+    }
+
+    .buyer-decision-actions button {
+        width: 100%;
+    }
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .buyer-deal-card,
+    .buyer-deal-card-footer a,
+    .buyer-deal-back,
+    .buyer-decision-actions button {
+        transition: none;
+    }
+
+    .buyer-deal-skeletons div,
+    .buyer-deal-details-loading {
+        animation: none;
+    }
+}
