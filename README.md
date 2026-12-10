@@ -40,3 +40,10 @@ See `frontend/README.md` for a walkthrough of testing a live auction end-to-end.
 ## Deploying to AWS
 
 `infra/aws/` contains idempotent, ordered shell scripts to provision RDS Postgres, S3 (product images + frontend), ECS Fargate (backend), and CloudFront. See `infra/aws/README.md` for the run order and teardown instructions.
+
+## Hackathon team
+
+We built BidVerse together during a hackathon in Bengaluru.
+
+- [Vigneshv-23](https://github.com/Vigneshv-23)
+- [Mohan S](https://github.com/Mohansithaiya)
